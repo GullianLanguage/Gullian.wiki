@@ -33,3 +33,15 @@ union BookAndHq {
     hq: Hq
 }
 ```
+
+## Function Declarations
+```kotlin
+fun add(a: int, b: int) : int {
+    return a + b
+}
+
+# You can also override functions
+fun add(a: float, b: float) : int {
+    return a + b
+}
+```
