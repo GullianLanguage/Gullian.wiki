@@ -1,5 +1,10 @@
 # Welcome to the Gullian wiki!
 
+## Basic types
+```go
+bool int float ptr str array
+```
+
 ## Type declarations
 This is how you declare data structures in Gullian
 
