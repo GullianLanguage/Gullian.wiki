@@ -1,7 +1,7 @@
 # Welcome to the Gullian wiki!
 
 ## Basic types
-```go
+```cpp
 bool int float ptr str array
 ```
 
