@@ -2,7 +2,7 @@
 
 ## Basic types
 ```cpp
-bool int float ptr str array
+bool int float ptr str std.vec.Vector
 ```
 
 ## Type declarations
